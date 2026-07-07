@@ -1,0 +1,8 @@
+﻿From,"2026-06-12 00:00:00"
+To,"2026-06-12 23:59:59"
+Name,Dritm112
+"Report Date","2026-06-22 17:03:25"
+
+"Agent name","Agent Username","Login Time","Logout Time",Duration,Breaks,comment
+"Diksha Sharma",Dritm112,"2026-06-12 21:42:34","2026-06-12 22:01:14",00:18:40,"No Breaks Available",Agent_Logout
+"Diksha Sharma",Dritm112,"2026-06-12 14:29:45","2026-06-12 21:42:24",07:12:39,"Break Reason :Feedback_Break,Break Time :16:08:08,Available Time :16:09:20,Duration00:01:12  |  Break Reason :Feedback_Break,Break Time :16:26:17,Available Time :16:29:54,Duration00:03:37  |  Break Reason :Feedback_Break,Break Time :17:59:27,Available Time :18:04:39,Duration00:05:12  |  Break Reason :Washroom_Break,Break Time :21:06:54,Available Time :21:07:07,Duration00:00:13  |  Break Reason :Tea_Break,Break Time :21:21:39,Available Time :21:41:45,Duration00:20:06  |  ",Agent_Logout

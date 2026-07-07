@@ -1,0 +1,12 @@
+﻿From,"2026-06-23 00:00:00"
+To,"2026-06-23 23:59:59"
+Agent,Dritm131
+"Report Date","2026-06-23 16:51:24"
+
+"Agent name","Agent Username","Agent Email","First Login Time","Queue name","Login Time","Logout Time",Duration,Breaks,comment
+"Simran ",Dritm131,,,Himseva_Outbound1,"2026-06-23 14:15:26","2026-06-23 14:31:34",00:16:08,"Break Reason :Feedback_Break,Break Time :14:16:45,Available Time :14:16:54,Duration00:00:09  |  ",Agent_Logout
+"Simran ",Dritm131,,,Inbound,"2026-06-23 11:38:47","2026-06-23 14:15:26",02:36:39,"Break Reason :Washroom_Break,Break Time :11:57:54,Available Time :11:59:38,Duration00:01:44  |  Break Reason :Tea_Break,Break Time :12:13:07,Available Time :12:18:41,Duration00:05:34  |  Break Reason :Lunch,Break Time :12:47:42,Available Time :12:56:03,Duration00:08:21  |  Break Reason :Washroom_Break,Break Time :13:38:07,Available Time :13:40:42,Duration00:02:35  |  Break Reason :Washroom_Break,Break Time :13:50:52,Available Time :13:51:41,Duration00:00:49  |  Break Reason :Washroom_Break,Break Time :14:00:37,Available Time :14:02:15,Duration00:01:38  |  ",Agent_Logout
+"Simran ",Dritm131,,,Himseva_Outbound1,"2026-06-23 11:22:49","2026-06-23 11:38:47",00:15:58,"No Breaks Available",Agent_Logout
+"Simran ",Dritm131,,,Inbound,"2026-06-23 09:01:32","2026-06-23 11:22:49",02:21:17,"Break Reason :Tea_Break,Break Time :09:10:22,Available Time :09:16:42,Duration00:06:20  |  Break Reason :Washroom_Break,Break Time :11:18:29,Available Time :11:20:40,Duration00:02:11  |  Break Reason :Feedback_Break,Break Time :11:22:02,Available Time :11:22:20,Duration00:00:18  |  ",Agent_Logout
+"Simran ",Dritm131,,,Himseva_Outbound1,"2026-06-23 08:52:08","2026-06-23 09:01:23",00:09:15,"No Breaks Available",Agent_Logout
+"Simran ",Dritm131,,"2026-06-23 06:55:12",Inbound,"2026-06-23 06:55:12","2026-06-23 08:52:08",01:56:56,"Break Reason :Washroom_Break,Break Time :07:05:19,Available Time :07:06:04,Duration00:00:45  |  ",Agent_Logout

@@ -1,0 +1,18 @@
+
+
+MONGO_URI=mongodb+srv://YogeshNamdev123:DdtgShimla@cluster0.szbk2cm.mongodb.net/?appName=Cluster0
+MONGO_DB_NAME=chattu_local
+
+JWT_SECRET=djgjkdshbgjkhfnjksdfhbnsjkdfsdhjfk
+
+ADMIN_SECRET_KEY=sample admin kjey
+
+NODE_ENV=DEVELOPMENT
+
+CLIENT_URL = frontend url
+PUBLIC_BASE_URL=http://localhost:3001
+
+
+CLOUDINARY_CLOUD_NAME=dxggztak2
+CLOUDINARY_API_KEY=699271466336529
+CLOUDINARY_API_SECRET=RISi68Tb78jmlO6TLXAiVf5R2Mw

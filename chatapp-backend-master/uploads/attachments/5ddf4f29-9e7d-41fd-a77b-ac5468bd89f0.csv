@@ -1,0 +1,13 @@
+﻿From,"2026-06-12 07:00:00"
+To,"2026-06-12 21:59:59"
+Agent,Dritm112
+"Report Date","2026-06-22 17:03:33"
+
+"Agent name","Agent Username","Agent Email","First Login Time","Queue name","Login Time","Logout Time",Duration,Breaks,comment
+"Diksha Sharma",Dritm112,,,Inbound,"2026-06-12 21:42:34","2026-06-12 22:01:14",00:18:40,"Break Reason :Washroom_Break,Break Time :21:54:20,Available Time :21:58:33,Duration00:04:13  |  ",Agent_Logout
+"Diksha Sharma",Dritm112,,,Himseva_Outbound1,"2026-06-12 21:04:18","2026-06-12 21:42:24",00:38:06,"Break Reason :Washroom_Break,Break Time :21:06:54,Available Time :21:07:07,Duration00:00:13  |  Break Reason :Tea_Break,Break Time :21:21:39,Available Time :21:41:45,Duration00:20:06  |  ",Agent_Logout
+"Diksha Sharma",Dritm112,,,Inbound,"2026-06-12 20:09:50","2026-06-12 21:04:18",00:54:28,"No Breaks Available",Agent_Logout
+"Diksha Sharma",Dritm112,,,Himseva_Outbound1,"2026-06-12 19:50:05","2026-06-12 20:09:50",00:19:45,"No Breaks Available",Agent_Logout
+"Diksha Sharma",Dritm112,,,Inbound,"2026-06-12 19:31:34","2026-06-12 19:50:05",00:18:31,"No Breaks Available",Agent_Logout
+"Diksha Sharma",Dritm112,,,Himseva_Manual_Preview,"2026-06-12 14:45:39","2026-06-12 19:31:34",04:45:55,"Break Reason :Feedback_Break,Break Time :16:08:08,Available Time :16:09:20,Duration00:01:12  |  Break Reason :Feedback_Break,Break Time :16:26:17,Available Time :16:29:54,Duration00:03:37  |  Break Reason :Feedback_Break,Break Time :17:59:27,Available Time :18:04:39,Duration00:05:12  |  ",Agent_Logout
+"Diksha Sharma",Dritm112,,"2026-06-12 14:29:45",Inbound,"2026-06-12 14:29:45","2026-06-12 14:45:39",00:15:54,"No Breaks Available",Agent_Logout
